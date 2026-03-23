@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>女性求人 | 日立デリヘル 秘密の出張部屋</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { overflow-y: scroll; font-size: 62.5%; }
+html, body {
+  background: #F0F0F0;
+  color: #333;
+  font-family: "ヒラギノ角ゴ Pro W3","Hiragino Kaku Gothic Pro","メイリオ","Meiryo","Osaka","MS Pゴシック","MS PGothic",sans-serif;
+  height: auto;
+  text-align: center;
+  width: 100%;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
+
+/* ─── HEADER ─── */
+#header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  text-align: center;
+}
+.site-logo {
+  display: inline-block;
+  border: 2px solid #333;
+  padding: 4px 20px;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  color: #333;
+  line-height: 1;
+}
+.site-logo small {
+  display: block;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  font-weight: normal;
+  margin-top: 2px;
+}
+
+/* ─── FIXED BOTTOM BAR ─── */
+#fix_contact_wrap {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  background: #fff;
+  border-top: 2px solid #e83d6e;
+}
+.fix_contact_inner {
+  display: flex;
+  align-items: stretch;
+}
+.fix_contact_inner a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  font-size: 1.0rem;
+  font-weight: bold;
+  gap: 3px;
+  border-right: 1px solid #eee;
+}
+.fix_contact_inner a:last-child { border-right: none; }
+.fix_contact_inner .menu-btn { background: #333; color: #fff; }
+.fix_contact_inner .tel-btn { background: #fff; color: #e83d6e; }
+.fix_contact_inner .mail-btn { background: #fff; color: #e83d6e; }
+.fix_contact_inner .line-btn { background: #06c755; color: #fff; }
+.fix_contact_inner a .icon { font-size: 1.8rem; }
+.fix_contact_inner a span { font-size: 0.9rem; }
+
+/* ─── HERO SLIDER AREA ─── */
+.hero-area {
+  background: #F0F0F0;
+  margin-bottom: 0;
+}
+
+.hero-banner {
+  position: relative;
+  background: #f5c842;
+  overflow: hidden;
+  max-width: 584px;
+  margin: 0 auto;
+}
+
+.hero-banner-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 20px 0 0 16px;
+  min-height: 320px;
+  position: relative;
+}
+
+.hero-text-block {
+  text-align: left;
+  flex: 1;
+  padding-bottom: 20px;
+}
+
+.hero-main-title {
+  font-size: 3.8rem;
+  font-weight: 900;
+  color: #00bcd4;
+  text-shadow: 2px 2px 0 #fff, -1px -1px 0 #fff;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.hero-catch {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333;
+  line-height: 1.6;
+  background: rgba(255,255,255,0.85);
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.hero-person {
+  width: 160px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-person-placeholder {
+  width: 160px;
+  height: 260px;
+  background: linear-gradient(180deg, #fde8a0 0%, #f5c842 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+}
+
+/* STEP FLOW */
+.step-flow {
+  background: #F0F0F0;
+  padding: 20px 16px;
+  max-width: 584px;
+  margin: 0 auto;
+}
+
+.step-flow-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #e83d6e;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.step-num {
+  background: #00bcd4;
+  color: #fff;
+  padding: 14px 12px;
+  font-size: 1.0rem;
+  font-weight: bold;
+  text-align: center;
+  min-width: 60px;
+  line-height: 1.2;
+}
+
+.step-num .num { font-size: 2.0rem; display: block; }
+
+.step-label {
+  flex: 1;
+  font-size: 2.0rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 14px 8px;
+  color: #333;
+}
+
+.step-arrow {
+  text-align: center;
+  color: #e83d6e;
+  font-size: 2.0rem;
+  line-height: 1;
+  margin: 2px 0;
+}
+
+.step-highlight {
+  background: #e83d6e;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 8px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+/* ─── LEAD TEXT ─── */
+.lead-text {
+  background: #fff;
+  padding: 20px 16px;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  text-align: left;
+  max-width: 584px;
+  margin: 0 auto;
+  border-top: 3px solid #e83d6e;
+}
+
+/* ─── SECTION COMMON ─── */
+.section-wrap {
+  max-width: 584px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+.section-title {
+  background: #e83d6e;
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 12px 16px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-body {
+  background: #fff;
+  padding: 16px;
+  text-align: left;
+}
+
+/* ─── SALARY ─── */
+.salary-big {
+  text-align: center;
+  padding: 16px;
+  background: linear-gradient(135deg, #2c1654, #6b3fa0);
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.salary-big .label { font-size: 1.3rem; margin-bottom: 4px; }
+.salary-big .amount { font-size: 4.0rem; font-weight: 900; color: #f5c842; line-height: 1; }
+.salary-big .amount small { font-size: 2.0rem; }
+
+.salary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+.salary-table th {
+  background: #2c1654;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+.salary-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+.salary-table .price {
+  font-size: 2.0rem;
+  font-weight: bold;
+  color: #e83d6e;
+}
+.salary-table tr:nth-child(even) td { background: #fff5f7; }
+
+.salary-note { font-size: 1.1rem; color: #888; text-align: center; }
+
+/* ─── TIMELINE ─── */
+.tl-person {
+  background: #f0ebf8;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.tl-person-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.tl-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: #8b6fad;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; color: #fff;
+}
+.tl-name { font-size: 1.6rem; font-weight: bold; }
+.tl-tag {
+  font-size: 1.0rem; background: #8b6fad; color: #fff;
+  padding: 2px 8px; border-radius: 20px; margin-left: 4px;
+}
+.tl-row {
+  display: grid;
+  grid-template-columns: 80px 70px 1fr;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(139,111,173,0.2);
+  font-size: 1.3rem;
+}
+.tl-row:last-child { border-bottom: none; }
+.tl-time { color: #8b6fad; font-weight: bold; font-size: 1.2rem; }
+.tl-course {
+  background: #8b6fad; color: #fff;
+  font-size: 1.0rem; padding: 3px 6px;
+  border-radius: 4px; text-align: center;
+}
+.tl-earn { font-size: 1.6rem; font-weight: bold; color: #e83d6e; text-align: right; }
+.tl-total {
+  background: #2c1654; color: #fff;
+  border-radius: 6px; padding: 10px 14px;
+  display: flex; justify-content: space-between;
+  align-items: center; margin-top: 8px;
+  font-size: 1.3rem;
+}
+.tl-total .total { font-size: 2.2rem; font-weight: 900; color: #f5c842; }
+
+/* ─── FEATURES ─── */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.feature-item {
+  background: #fff5f7;
+  border: 1px solid #f7a8b5;
+  border-radius: 8px;
+  padding: 14px 10px;
+  text-align: center;
+}
+.feature-item .icon { font-size: 2.8rem; margin-bottom: 6px; }
+.feature-item .title {
+  font-size: 1.3rem; font-weight: bold;
+  color: #e83d6e; margin-bottom: 4px;
+}
+.feature-item .desc { font-size: 1.1rem; color: #666; line-height: 1.6; }
+
+/* ─── VOICES ─── */
+.voice-item {
+  background: #f0ebf8;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.voice-board {
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 1.3rem;
+  line-height: 1.9;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: "Noto Serif JP", "ヒラギノ明朝", serif;
+}
+.voice-date {
+  font-size: 1.0rem; color: #8b6fad;
+  background: #fff; display: inline-block;
+  padding: 2px 10px; border-radius: 20px; margin-bottom: 6px;
+}
+.voice-name { font-size: 1.5rem; font-weight: bold; margin-bottom: 6px; }
+.voice-text { font-size: 1.2rem; color: #666; line-height: 1.8; }
+
+/* ─── POINT / CAUTION ─── */
+.point-box {
+  background: #f8f8f8;
+  border-left: 4px solid #e83d6e;
+  padding: 14px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 12px;
+}
+.point-box h4 {
+  color: #e83d6e; font-size: 1.4rem;
+  font-weight: bold; margin-bottom: 8px;
+}
+.point-box ul {
+  padding-left: 16px; font-size: 1.3rem; color: #666;
+}
+.point-box ul li { margin-bottom: 4px; }
+
+.caution-box {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 6px; padding: 14px;
+  margin-bottom: 12px; font-size: 1.3rem;
+}
+.caution-box h4 { color: #e65100; font-weight: bold; margin-bottom: 8px; font-size: 1.3rem; }
+.caution-box p { color: #666; margin-bottom: 4px; }
+
+/* ─── FAQ ─── */
+.faq-item {
+  margin-bottom: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+.faq-q {
+  background: #fff5f7;
+  padding: 12px 14px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #e83d6e;
+  display: flex;
+  gap: 8px;
+  text-align: left;
+}
+.faq-q::before { content: 'Q.'; font-size: 1.5rem; flex-shrink: 0; }
+.faq-a {
+  padding: 12px 14px;
+  font-size: 1.3rem;
+  color: #666;
+  background: #fff;
+  line-height: 1.8;
+  display: flex;
+  gap: 8px;
+  text-align: left;
+}
+.faq-a::before { content: 'A.'; color: #8b6fad; font-weight: bold; flex-shrink: 0; }
+
+/* ─── NO.1 ─── */
+.no1-section {
+  background: linear-gradient(135deg, #2c1654, #7b4fa8);
+  padding: 20px 16px;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 0;
+}
+.no1-title { font-size: 1.8rem; font-weight: bold; margin-bottom: 14px; }
+.no1-title span { color: #f5c842; }
+.no1-badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.no1-badge {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px; padding: 10px 14px;
+}
+.no1-badge .bl { font-size: 1.0rem; opacity: 0.8; margin-bottom: 3px; }
+.no1-badge .rank { font-size: 2.6rem; font-weight: 900; color: #f5c842; line-height: 1; }
+.no1-badge .rs { font-size: 1.0rem; color: #f5c842; }
+
+/* ─── APPLY ─── */
+.apply-section {
+  background: linear-gradient(135deg, #fff5f7, #f0ebf8);
+  padding: 20px 16px;
+  max-width: 584px;
+  margin: 0 auto;
+}
+.apply-title {
+  font-size: 1.8rem; font-weight: bold;
+  color: #e83d6e; margin-bottom: 8px; text-align: center;
+}
+.apply-note {
+  font-size: 1.2rem; color: #666;
+  margin-bottom: 16px; text-align: center; line-height: 1.8;
+}
+.apply-note strong { color: #e83d6e; }
+
+.template-box {
+  background: #fff; border-radius: 8px;
+  padding: 16px; margin-bottom: 16px;
+  border: 1px solid #f7a8b5;
+}
+.template-box h4 {
+  color: #e83d6e; font-size: 1.4rem;
+  font-weight: bold; margin-bottom: 12px; text-align: center;
+}
+.tpl-item {
+  display: flex; gap: 8px; padding: 7px 0;
+  border-bottom: 1px dashed #eee; font-size: 1.3rem;
+}
+.tpl-item:last-child { border-bottom: none; }
+.tpl-item .field { color: #8b6fad; font-weight: bold; min-width: 130px; flex-shrink: 0; }
+.tpl-item .ex { color: #888; font-size: 1.1rem; }
+
+.apply-buttons {
+  display: flex; flex-direction: column;
+  gap: 10px; margin-bottom: 14px;
+}
+.apply-btn {
+  display: flex; align-items: center; justify-content: center;
+  gap: 8px; padding: 14px 20px; border-radius: 30px;
+  font-size: 1.5rem; font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.apply-btn.line { background: #06c755; color: #fff; }
+.apply-btn.tel { background: #f5c842; color: #333; }
+.apply-btn.mail { background: #8b6fad; color: #fff; }
+
+.apply-lineid {
+  font-size: 1.2rem; color: #666;
+  text-align: center; margin-top: 10px;
+}
+.apply-lineid strong { color: #06c755; font-size: 1.5rem; }
+
+/* ─── URGENT BADGE ─── */
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.6} }
+.urgent-badge {
+  animation: pulse 1.5s infinite;
+  background: #e83d6e; color: #fff;
+  font-size: 1.2rem; font-weight: bold;
+  padding: 3px 12px; border-radius: 20px;
+  display: inline-block;
+}
+
+/* ─── SALARY BANNER ─── */
+.salary-banner {
+  background: linear-gradient(90deg, #e83d6e, #c0255a);
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  max-width: 584px;
+  margin: 0 auto;
+}
+.salary-banner .sb-label { font-size: 1.4rem; margin-bottom: 4px; }
+.salary-banner .sb-amount { font-size: 3.6rem; font-weight: 900; color: #f5c842; line-height: 1; }
+.salary-banner .sb-amount small { font-size: 1.8rem; }
+.salary-banner .sb-sub { font-size: 1.2rem; margin-top: 6px; }
+
+/* ─── SPACER ─── */
+.spacer { height: 70px; } /* fixed bottombar height */
+
+/* ─── FOOTER ─── */
+#foot {
+  background: #2c1654;
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  padding: 20px 16px;
+  font-size: 1.2rem;
+  line-height: 2;
+}
+#foot .fname { color: #fff; font-size: 1.6rem; font-weight: bold; margin-bottom: 6px; }
+</style>
+</head>
+<body id="top">
+
+<!-- HEADER -->
+<header id="header">
+  <div class="site-logo">
+    秘密の出張部屋
+    <small>FASHION HEALTH</small>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero-area">
+  <div class="hero-banner">
+    <div class="hero-banner-inner">
+      <div class="hero-text-block">
+        <div class="step-highlight">LINEやメールで</div>
+        <div class="hero-main-title">秘密の<br>出張部屋</div>
+        <div class="hero-catch">
+          面接も体験入店も<br>
+          全て自分の<br>
+          スケジュールで<br>
+          決める！
+        </div>
+      </div>
+      <div class="hero-person">
+        <div class="hero-person-placeholder">👩</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP FLOW -->
+  <div class="step-flow">
+    <div class="step-item">
+      <div class="step-num">STEP<span class="num">01</span></div>
+      <div class="step-label">応募</div>
+    </div>
+    <div class="step-arrow">▼</div>
+    <div class="step-item">
+      <div class="step-num">STEP<span class="num">02</span></div>
+      <div class="step-label">日程決め</div>
+    </div>
+    <div class="step-arrow">▼</div>
+    <div class="step-item">
+      <div class="step-num">STEP<span class="num">03</span></div>
+      <div class="step-label">面接</div>
+    </div>
+    <div class="step-arrow">▼</div>
+    <div class="step-item">
+      <div class="step-num">STEP<span class="num">04</span></div>
+      <div class="step-label">体験入店</div>
+    </div>
+  </div>
+</div>
+
+<!-- LEAD TEXT -->
+<div class="lead-text">
+  ２０代〜５０代位の方を大募集です！個室待機完備で日立エリアで一番反響があるお店！人妻さん、主婦さんも大募集！！
+</div>
+
+<!-- NO.1 -->
+<div class="no1-section">
+  <div class="no1-title">三冠達成！<span>上位獲得！？</span><br><small style="font-size:1.3rem;opacity:0.9">日立エリア唯一！？の個室待機完備！！</small></div>
+  <div class="no1-badges">
+    <div class="no1-badge">
+      <div class="bl">口コミ件数</div>
+      <div class="rank">No.1</div>
+      <div class="rs">CLASS</div>
+    </div>
+    <div class="no1-badge">
+      <div class="bl">某サイトAランキング</div>
+      <div class="rank">No.1</div>
+      <div class="rs">CLASS</div>
+    </div>
+    <div class="no1-badge">
+      <div class="bl">某サイトBランキング</div>
+      <div class="rank">No.1</div>
+      <div class="rs">CLASS</div>
+    </div>
+  </div>
+</div>
+
+<!-- SALARY BANNER -->
+<div class="salary-banner">
+  <div class="sb-label">🔥 期間限定 60分バック率80%</div>
+  <div class="sb-amount">13,000<small>円</small></div>
+  <div class="sb-sub">10時間勤務で 日給 80,000円以上も可能！</div>
+</div>
+
+<!-- 急募 -->
+<div class="section-wrap">
+  <div class="section-title">📢 急募インフォメーション</div>
+  <div class="section-body">
+    <div style="text-align:center; padding: 6px 0;">
+      <span class="urgent-badge">🔥 急募中</span>
+      <p style="margin-top:10px; font-size:1.4rem; font-weight:bold; color:#e83d6e;">ずっと続く圧倒的！？な高待遇</p>
+      <p style="font-size:1.3rem; color:#666; margin-top:8px; line-height:1.8;">
+        待機時間リラックスしたい人にうってつけ！<br>
+        <strong>個室待機＆自宅待機が可能！</strong>
+      </p>
+      <p style="font-size:1.3rem; margin-top:10px; color:#666;">
+        1日の接客数：<strong>3〜5人</strong>　1回の平均接客時間：<strong>90分</strong>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- 給与 -->
+<div class="section-wrap">
+  <div class="section-title">💰 給与情報</div>
+  <div class="section-body">
+    <table class="salary-table">
+      <thead>
+        <tr><th>コース</th><th>女性受取額（指名料込）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>60分</td><td class="price">13,000円</td></tr>
+        <tr><td>90分</td><td class="price">16,000円</td></tr>
+        <tr><td>120分</td><td class="price">21,000円</td></tr>
+        <tr><td>延長30分</td><td class="price">5,000円</td></tr>
+      </tbody>
+    </table>
+    <p class="salary-note">※出勤状況により金額が変わる場合もございます</p>
+  </div>
+</div>
+
+<!-- 在籍の1日 -->
+<div class="section-wrap">
+  <div class="section-title">📅 在籍女性の1日をご紹介</div>
+  <div class="section-body">
+    <div class="tl-person">
+      <div class="tl-person-head">
+        <div class="tl-avatar">👩</div>
+        <div class="tl-name">ミキさん <span class="tl-tag">40代・主婦</span></div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-time">12:00〜14:00</div>
+        <div class="tl-course">120分指名</div>
+        <div class="tl-earn">21,000円</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-time">14:00〜15:30</div>
+        <div class="tl-course">90分指名</div>
+        <div class="tl-earn">16,000円</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-time">16:00〜18:00</div>
+        <div class="tl-course">120分指名</div>
+        <div class="tl-earn">21,000円</div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-time">19:00〜22:00</div>
+        <div class="tl-course">180分指名</div>
+        <div class="tl-earn">31,000円</div>
+      </div>
+      <div class="tl-total">
+        <div>22:00退勤 本日のバック総額</div>
+        <div class="total">85,000円</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 未経験 -->
+<div class="section-wrap">
+  <div class="section-title">🌸 未経験の方へ</div>
+  <div class="section-body">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="icon">🏠</div>
+        <div class="title">個室待機完備</div>
+        <div class="desc">日立エリア唯一！？プライバシー完全保護</div>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🛡️</div>
+        <div class="title">顔出し一切なし</div>
+        <div class="desc">知人バレ防止対策万全！</div>
+      </div>
+      <div class="feature-item">
+        <div class="icon">📅</div>
+        <div class="title">自由出勤制</div>
+        <div class="desc">週1日〜OK！副業も歓迎</div>
+      </div>
+      <div class="feature-item">
+        <div class="icon">💴</div>
+        <div class="title">完全日払い制</div>
+        <div class="desc">当日その場でお受け取り</div>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🔒</div>
+        <div class="title">シークレット在籍</div>
+        <div class="desc">サイト上から在籍が見えない独自システム</div>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🚗</div>
+        <div class="title">女性ドライバー在籍</div>
+        <div class="desc">送迎あり！一人移動が不安でも安心</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 経験者 -->
+<div class="section-wrap">
+  <div class="section-title">⭐ 経験者の方へ</div>
+  <div class="section-body">
+    <div class="point-box">
+      <h4>他店より高いバック率！</h4>
+      <p style="font-size:1.3rem;color:#666">経験者様には特別バック率をご用意。まずはご相談ください。</p>
+    </div>
+    <div class="point-box">
+      <h4>移転歓迎！入店初日から稼げます</h4>
+      <p style="font-size:1.3rem;color:#666">他店からの移転大歓迎！指名客もすぐ付きます。</p>
+    </div>
+  </div>
+</div>
+
+<!-- 在籍の声 -->
+<div class="section-wrap">
+  <div class="section-title">💬 キャストさんのリアルな声</div>
+  <div class="section-body">
+    <div class="voice-item">
+      <div class="voice-board">
+        秘密の出張部屋<br>副業で12月<br>¥48,000稼ぎました♡<br>☆りほ☆
+      </div>
+      <div class="voice-date">入店日 2023年8月</div>
+      <div class="voice-name">30代 りほさん</div>
+      <div class="voice-text">同じエリアからの移転で入店しました。入店初日から忙しくスタッフさんも的確なアドバイスをくれるので稼ぎやすいです♪</div>
+    </div>
+    <div class="voice-item">
+      <div class="voice-board">
+        秘密の出張部屋<br>今日16:00〜22:00出勤で<br>¥50,000稼ぎました！！<br>♡ミキ♡
+      </div>
+      <div class="voice-date">入店日 2024年10月</div>
+      <div class="voice-name">40代 ミキさん</div>
+      <div class="voice-text">スタッフさんは女の子思いの方たちで安心して働けています。お給料も以前の店舗より倍以上稼いでいます！</div>
+    </div>
+  </div>
+</div>
+
+<!-- 安心安全 -->
+<div class="section-wrap">
+  <div class="section-title">🔐 安心・安全！個人情報が漏れません</div>
+  <div class="section-body">
+    <p style="text-align:center; font-size:1.8rem; font-weight:bold; color:#e83d6e; margin-bottom:14px;">
+      みんな誰でもカンタン応募！24時間いつでもOK！
+    </p>
+    <div class="point-box">
+      <h4>【当店のポイント】</h4>
+      <ul>
+        <li>茨城県日立市で一番反響のあるお店です</li>
+        <li>18歳から50歳位までの方を常に募集</li>
+        <li>シークレット在籍でサイト上から見えません</li>
+        <li>経験と実績・顧客数の多さが他店と大違い</li>
+      </ul>
+    </div>
+    <div class="caution-box">
+      <h4>⚠ まずデメリットは？</h4>
+      <p>・風俗のお友達を作ることは出来ません</p>
+      <p>・保証はございません</p>
+      <p>・不誠実な女の子は採用しておりません</p>
+      <p style="margin-top:8px; font-weight:bold; color:#e83d6e;">
+        トラブル1位→実物と写真が違う！<br>
+        トラブル2位→体重が違う！<br>
+        この2点を守ればトラブルは防げます。
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div class="section-wrap">
+  <div class="section-title">❓ よくある質問</div>
+  <div class="section-body">
+    <div class="faq-item">
+      <div class="faq-q">未経験でも働けますか？</div>
+      <div class="faq-a">もちろんです！丁寧にサポートします。1日体験入店からOKです。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">顔バレが心配です</div>
+      <div class="faq-a">顔出し不要。シークレット在籍システムでサイト上から見えません。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">どれくらい稼げますか？</div>
+      <div class="faq-a">1日3〜5本で日給5〜8万円が目安。指名がつくとさらにアップ！</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">自由出勤ですか？</div>
+      <div class="faq-a">完全自由出勤制。週1日〜、副業・ダブルワークも大丈夫です。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">ぽっちゃり・年齢が気になります</div>
+      <div class="faq-a">20代〜50代、体型問わず大歓迎！落ち着いた大人の女性が活躍しやすいお店です。</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">個室待機とは？</div>
+      <div class="faq-a">日立エリア唯一！？の個室待機スペース。他の女の子と会わず一人でゆっくり待機できます。自宅待機も可能。</div>
+    </div>
+  </div>
+</div>
+
+<!-- 応募 -->
+<div class="apply-section">
+  <div class="apply-title">📝 ご応募方法</div>
+  <div class="apply-note">
+    下記テンプレートをコピーして送信するだけ！担当者が即返信します。<br>
+    <strong>※18歳未満・高校生の応募はできません。</strong>
+  </div>
+  <div class="template-box">
+    <h4>↓↓↓ 応募テンプレートはここから ↓↓↓</h4>
+    <div class="tpl-item"><span class="field">■なぜ当店に応募？</span><span class="ex">（詳しく記入で採用率UP＆バック率還元）</span></div>
+    <div class="tpl-item"><span class="field">■出稼ぎ期間</span><span class="ex">○月○日〜○月○日の○日間</span></div>
+    <div class="tpl-item"><span class="field">■お住まい</span><span class="ex">○県○○市（大体でOK）</span></div>
+    <div class="tpl-item"><span class="field">■年齢</span></div>
+    <div class="tpl-item"><span class="field">■身長・体重</span></div>
+    <div class="tpl-item"><span class="field">■カップサイズ</span></div>
+    <div class="tpl-item"><span class="field">■1日の稼ぎたい金額</span></div>
+    <div class="tpl-item"><span class="field">■風俗経験</span><span class="ex">有る・無し</span></div>
+    <div class="tpl-item"><span class="field">■在籍店・源氏名</span></div>
+    <div class="tpl-item"><span class="field">■刺青・傷等</span><span class="ex">有る・無し（ある場合は写メ送付）</span></div>
+    <div class="tpl-item"><span class="field">■煙草</span><span class="ex">吸う・吸わない</span></div>
+    <div class="tpl-item"><span class="field">■面接希望日・時間</span></div>
+    <div class="tpl-item"><span class="field">■その他質問</span></div>
+    <p style="text-align:center; margin-top:14px; font-size:1.1rem; color:#888;">
+      ※出稼ぎ・体験入店希望の場合は下着姿の全身写真を2枚以上送付
+    </p>
+  </div>
+  <div class="apply-buttons">
+    <a href="https://line.me/R/ti/p/himitunoshutcho" class="apply-btn line">📱 LINEで応募する</a>
+    <a href="tel:XXXXXXXXXX" class="apply-btn tel">📞 電話で応募する</a>
+    <a href="mailto:info@himitsu.jp" class="apply-btn mail">✉ メールで応募する</a>
+  </div>
+  <div class="apply-lineid">
+    LINE ID → <strong>himitunoshutcho</strong> を追加して送信してください
+  </div>
+</div>
+
+<div class="spacer"></div>
+
+<!-- FOOTER -->
+<footer id="foot">
+  <p class="fname">日立デリヘル 秘密の出張部屋</p>
+  <p>エリア：日立の風俗求人　職種：デリヘル</p>
+  <p>※当サイトは18歳未満または高校生のご利用をお断りしております。</p>
+  <p style="font-size:1.0rem; margin-top:6px;">© 秘密の出張部屋 All Rights Reserved.</p>
+</footer>
+
+<!-- FIXED BOTTOM BAR -->
+<div id="fix_contact_wrap">
+  <div class="fix_contact_inner">
+    <a href="#top" class="menu-btn">
+      <span class="icon">☰</span>
+      <span>MENU</span>
+    </a>
+    <a href="tel:XXXXXXXXXX" class="tel-btn">
+      <span class="icon">📞</span>
+      <span>電話で<br>お問い合わせ</span>
+    </a>
+    <a href="mailto:info@himitsu.jp" class="mail-btn">
+      <span class="icon">✉</span>
+      <span>メールで<br>お問い合わせ</span>
+    </a>
+    <a href="https://line.me/R/ti/p/himitunoshutcho" class="line-btn">
+      <span class="icon">💬</span>
+      <span>LINEで<br>お問い合わせ</span>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
